@@ -1,0 +1,45 @@
+* {
+    background-color: white;
+}
+i {
+    color: brown;
+}
+h1 {
+    color: black;
+}
+span {
+    color: chocolate;
+}
+h3 {
+    color: black;
+    padding: 0.5rem;
+}
+p {
+    color: black;
+     padding: 0.5rem; 
+}
+img {
+    width: 90%;
+    border-radius:2.5rem;
+    padding: 1rem; 
+   
+}
+#pets { 
+    display: flex;
+    flex-direction: row;
+   margin-left: 20px;
+   justify-content: space-evenly;   
+}
+
+ .card {
+     width: 60rem; 
+    margin-right: 20rem; ;
+    border: 4px solid black;
+    border-radius: 2.5rem;
+   
+} 
+@media (width:375px){
+    #pets {
+        flex-wrap: wrap;
+    }
+}
